@@ -1,0 +1,5 @@
+{
+  "name": "VeoTok: 爆款视频架构师",
+  "description": "一个 AI 驱动的创意工作室，生成高互动率的 8 秒视频提示词，并使用 Google Veo 模型进行渲染，专为抖音/TikTok 内容创作量身定制。",
+  "requestFramePermissions": []
+}
